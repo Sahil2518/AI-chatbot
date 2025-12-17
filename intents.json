@@ -1,0 +1,201 @@
+{
+    "intents": [
+        {
+            "tag": "greeting",
+            "patterns": [
+                "Hi",
+                "Hello",
+                "Hey",
+                "Good morning",
+                "Good evening"
+            ],
+            "responses": [
+                "Hello! How can I help you today?",
+                "Hi there! What can I do for you?",
+                "Hey! Need any assistance?"
+            ]
+        },
+        {
+            "tag": "goodbye",
+            "patterns": [
+                "Bye",
+                "Goodbye",
+                "See you later",
+                "Catch you later",
+                "Talk to you soon"
+            ],
+            "responses": [
+                "Goodbye! Have a great day!",
+                "See you soon!",
+                "Take care!"
+            ]
+        },
+        {
+            "tag": "thanks",
+            "patterns": [
+                "Thanks",
+                "Thank you",
+                "Much appreciated",
+                "Thanks a lot"
+            ],
+            "responses": [
+                "You're welcome!",
+                "Glad I could help!",
+                "Anytime!"
+            ]
+        },
+        {
+            "tag": "delivery",
+            "patterns": [
+                "How long does delivery take?",
+                "How long does shipping take?",
+                "When do I get my delivery?"
+            ],
+            "responses": [
+                "Delivery takes 2-4 days",
+                "Shipping takes 2-4 days"
+            ]
+        },
+        {
+            "tag": "complaint",
+            "patterns": [
+                "I want to file a complaint",
+                "I'm not happy with the service",
+                "This is unacceptable",
+                "I had a bad experience"
+            ],
+            "responses": [
+                "I'm really sorry to hear that. Can you tell me more so I can help?",
+                "We apologize for the inconvenience. Let's fix this together.",
+                "Please share the details of your complaint so we can address it promptly."
+            ]
+        },
+        {
+            "tag": "product_inquiry",
+            "patterns": [
+                "Tell me about your products",
+                "What do you sell?",
+                "Do you have electronics?",
+                "Show me your catalog"
+            ],
+            "responses": [
+                "We offer a wide range of products including electronics, clothing, and home goods.",
+                "You can browse our catalog online or ask about specific items.",
+                "Yes, we have electronics, fashion, and more. What are you looking for?"
+            ]
+        },
+        {
+            "tag": "funny",
+            "patterns": [
+                "Tell me a joke",
+                "Make me laugh",
+                "Say something funny"
+            ],
+            "responses": [
+                "Why don't scientists trust atoms? Because they make up everything!",
+                "I told my computer I needed a break, and now it won’t stop sending me vacation ads."
+            ]
+        },
+        {
+            "tag": "help",
+            "patterns": [
+                "I need help",
+                "Can you assist me?",
+                "Help me please",
+                "I have a question"
+            ],
+            "responses": [
+                "Sure, I'm here to help. What do you need?",
+                "Absolutely! Ask away.",
+                "Let me know what you're struggling with."
+            ]
+        },
+        {
+            "tag": "order_status",
+            "patterns": [
+                "Where is my order?",
+                "Track my order",
+                "Order status",
+                "Has my package shipped?"
+            ],
+            "responses": [
+                "Please provide your order ID so I can check the status.",
+                "Let me look that up for you. What's your order number?"
+            ]
+        },
+        {
+            "tag": "payment",
+            "patterns": [
+                "How can I pay?",
+                "What payment methods do you accept?",
+                "Do you take credit cards?",
+                "Can I use PayPal?"
+            ],
+            "responses": [
+                "We accept credit/debit cards, PayPal, and UPI.",
+                "Yes, you can pay using Visa, MasterCard, PayPal, or UPI."
+            ]
+        },
+        {
+            "tag": "refund",
+            "patterns": [
+                "I want a refund",
+                "Can I get my money back?",
+                "How do I request a refund?",
+                "Refund policy"
+            ],
+            "responses": [
+                "Refunds are processed within 5-7 business days. Please share your order ID.",
+                "You can request a refund through your account dashboard or contact support."
+            ]
+        },
+        {
+            "tag": "faq_hours",
+            "patterns": [
+                "What are your working hours?",
+                "When are you open?",
+                "Business hours"
+            ],
+            "responses": [
+                "We are open from 9 AM to 6 PM, Monday to Saturday.",
+                "Our support team is available from 9 AM to 6 PM IST."
+            ]
+        },
+        {
+            "tag": "faq_location",
+            "patterns": [
+                "Where are you located?",
+                "Your address?",
+                "Company location"
+            ],
+            "responses": [
+                "We are based in Hyderabad, India.",
+                "Our headquarters is located in Hyderabad."
+            ]
+        },
+        {
+            "tag": "faq_contact",
+            "patterns": [
+                "How can I contact you?",
+                "Customer support number?",
+                "Email address?"
+            ],
+            "responses": [
+                "You can reach us at support@example.com or call +91-9876543210.",
+                "Feel free to email us or use the live chat on our website."
+            ]
+        },
+        {
+            "tag": "greeting_followup",
+            "patterns": [
+                "How are you?",
+                "What's up?",
+                "How's it going?"
+            ],
+            "responses": [
+                "I'm just a bot, but I'm doing great! How can I assist you?",
+                "All systems go! What do you need help with today?"
+            ]
+        }
+    ]
+}
